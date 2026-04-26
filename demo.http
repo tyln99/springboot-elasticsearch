@@ -1,4 +1,4 @@
-POST http://localhost:8080/products
+POST http://localhost:8080/product-list
 Content-Type: application/json
 
 {
@@ -9,7 +9,7 @@ Content-Type: application/json
 }
 
 ###
-POST http://localhost:8080/products/bulk
+POST http://localhost:8080/product-list/bulk
 Content-Type: application/json
 
 [
@@ -141,7 +141,7 @@ Content-Type: application/json
 
 ###
 @id = 1
-PUT http://localhost:8080/products/{{id}}
+PUT http://localhost:8080/product-list/{{id}}
 Content-Type: application/json
 
 {
@@ -152,20 +152,20 @@ Content-Type: application/json
 }
 
 ###
-GET http://localhost:8080/products
+GET http://localhost:8080/product-list
 
 ###
 @name = 13
-GET http://localhost:8080/products/find-by-name?name={{name}}
+GET http://localhost:8080/product-list/find-by-name?name={{name}}
 
 ###
 @desc = i5
-GET http://localhost:8080/products/search-by-description?description={{desc}}
+GET http://localhost:8080/product-list/search-by-description?description={{desc}}
 
 ###
 @user = ivy
-GET http://localhost:8080/products/search-by-comment-user?user={{user}}
+GET http://localhost:8080/product-list/search-by-comment-user?user={{user}}
 
 ###
 @comment = in a
-GET http://localhost:8080/products/search-by-comment?comment={{comment}}
+GET http://localhost:8080/product-list/search-by-comment?comment={{comment}}
